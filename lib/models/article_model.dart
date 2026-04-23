@@ -15,5 +15,5 @@ class ArticleModel {
       title: json['title'],
       subTitle: json['description'],
     );
-  }
+  } 
 }
