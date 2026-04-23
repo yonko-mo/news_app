@@ -9,7 +9,7 @@ class ArticleModel {
     required this.subTitle,
   });
 
-  factory ArticleModel.fromJson(Map<String, dynamic> json) {
+  factory ArticleModel.fromJson(Map<String, dynamic> json){
     return ArticleModel(
       image: json['urlToImage'],
       title: json['title'],

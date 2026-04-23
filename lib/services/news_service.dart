@@ -16,7 +16,7 @@ class NewsService {
       List<ArticleModel> articlesList = [];
       for (var article in articles) {
         ArticleModel articleModel = ArticleModel.fromJson(article);
-        articlesList.add(articleModel);
+        articlesList.add(articleModel); 
       }
       return articlesList;
     } catch (e) {
