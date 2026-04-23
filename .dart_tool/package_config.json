@@ -134,6 +134,12 @@
       "languageVersion": "3.9"
     },
     {
+      "name": "flutter_web_plugins",
+      "rootUri": "file:///C:/Users/alsan/develop/flutter/packages/flutter_web_plugins",
+      "packageUri": "lib/",
+      "languageVersion": "3.9"
+    },
+    {
       "name": "glob",
       "rootUri": "file:///C:/Users/alsan/AppData/Local/Pub/Cache/hosted/pub.dev/glob-2.1.3",
       "packageUri": "lib/",
@@ -426,6 +432,36 @@
       "rootUri": "file:///C:/Users/alsan/AppData/Local/Pub/Cache/hosted/pub.dev/web-1.1.1",
       "packageUri": "lib/",
       "languageVersion": "3.4"
+    },
+    {
+      "name": "webview_flutter",
+      "rootUri": "file:///C:/Users/alsan/AppData/Local/Pub/Cache/hosted/pub.dev/webview_flutter-4.13.1",
+      "packageUri": "lib/",
+      "languageVersion": "3.8"
+    },
+    {
+      "name": "webview_flutter_android",
+      "rootUri": "file:///C:/Users/alsan/AppData/Local/Pub/Cache/hosted/pub.dev/webview_flutter_android-4.11.0",
+      "packageUri": "lib/",
+      "languageVersion": "3.9"
+    },
+    {
+      "name": "webview_flutter_platform_interface",
+      "rootUri": "file:///C:/Users/alsan/AppData/Local/Pub/Cache/hosted/pub.dev/webview_flutter_platform_interface-2.15.1",
+      "packageUri": "lib/",
+      "languageVersion": "3.9"
+    },
+    {
+      "name": "webview_flutter_web",
+      "rootUri": "file:///C:/Users/alsan/AppData/Local/Pub/Cache/hosted/pub.dev/webview_flutter_web-0.2.3+4",
+      "packageUri": "lib/",
+      "languageVersion": "3.4"
+    },
+    {
+      "name": "webview_flutter_wkwebview",
+      "rootUri": "file:///C:/Users/alsan/AppData/Local/Pub/Cache/hosted/pub.dev/webview_flutter_wkwebview-3.24.5",
+      "packageUri": "lib/",
+      "languageVersion": "3.9"
     },
     {
       "name": "xdg_directories",
